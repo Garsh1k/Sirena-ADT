@@ -8,7 +8,7 @@ public sealed partial class CCVars
     ///     Link to Discord server to show in the launcher.
     /// </summary>
     public static readonly CVarDef<string> InfoLinksDiscord =
-        CVarDef.Create("infolinks.discord", "", CVar.SERVER | CVar.REPLICATED);
+        CVarDef.Create("infolinks.discord", "https://discord.gg/neDVhvQJBs", CVar.SERVER | CVar.REPLICATED);
 
     /// <summary>
     ///     Link to website to show in the launcher.
@@ -20,13 +20,13 @@ public sealed partial class CCVars
     ///     Link to GitHub page to show in the launcher.
     /// </summary>
     public static readonly CVarDef<string> InfoLinksGithub =
-        CVarDef.Create("infolinks.github", "", CVar.SERVER | CVar.REPLICATED);
+        CVarDef.Create("infolinks.github", "https://github.com/Garsh1k/Sirena-ADT", CVar.SERVER | CVar.REPLICATED);
 
     /// <summary>
     ///     Link to website to show in the launcher.
     /// </summary>
     public static readonly CVarDef<string> InfoLinksWebsite =
-        CVarDef.Create("infolinks.website", "https://boosty.to/adventuretime", CVar.SERVER | CVar.REPLICATED); // ADT-Tweak
+        CVarDef.Create("infolinks.website", "https://boosty.to/voko421", CVar.SERVER | CVar.REPLICATED); // Sirena
 
     /// <summary>
     ///     Link to wiki to show in the launcher.
@@ -50,7 +50,7 @@ public sealed partial class CCVars
     ///     Link to site handling ban appeals. Shown in ban disconnect messages.
     /// </summary>
     public static readonly CVarDef<string> InfoLinksAppeal =
-        CVarDef.Create("infolinks.appeal", "https://discord.com/channels/901772674865455115/1245787985891561544", CVar.SERVER | CVar.REPLICATED); //ADT-Tweak: Ссылка на обжалование
+        CVarDef.Create("infolinks.appeal", "https://discord.com/channels/1578478033353056318/1578713339180220426", CVar.SERVER | CVar.REPLICATED); //Sirena: Ссылка на обжалование
 
     /// <summary>
     ///     Link to Telegram channel to show in the launcher.
