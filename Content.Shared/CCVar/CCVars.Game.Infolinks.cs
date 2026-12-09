@@ -26,7 +26,7 @@ public sealed partial class CCVars
     ///     Link to website to show in the launcher.
     /// </summary>
     public static readonly CVarDef<string> InfoLinksWebsite =
-        CVarDef.Create("infolinks.website", "https://boosty.to/voko421", CVar.SERVER | CVar.REPLICATED); // Sirena
+        CVarDef.Create("infolinks.website", "https://boosty.to/garsh1k", CVar.SERVER | CVar.REPLICATED); // Sirena
 
     /// <summary>
     ///     Link to wiki to show in the launcher.
