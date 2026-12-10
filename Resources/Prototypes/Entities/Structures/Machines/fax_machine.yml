@@ -109,6 +109,7 @@
       visible: false
     - state:
       map: [ "enum.FaxMachineVisuals.VisualState" ]
+  - type: SirenaReservePowerDesk # Sirena
   - type: FaxMachine
     name: "Central Command"
     notifyAdmins: true
