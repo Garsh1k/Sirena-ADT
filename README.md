@@ -2,11 +2,11 @@
 <img alt="Space Station 14" width="880" height="300" src="https://raw.githubusercontent.com/space-wizards/asset-dump/de329a7898bb716b9d5ba9a0cd07f38e61f1ed05/github-logo.svg">
 </div>
 
-# Sirena: Space Station 14
+# Lyra: Space Station 14
 
 Space Station 14 это ремейк SS13, который работает на собственном движке [Robust Toolbox](https://github.com/space-wizards/RobustToolbox), написанном на C#.
 
-Sirena - это проект по игре Space Station 14, вновь оживлённый, целью которого является возвращение былого старого сервера sirena и возвращения той самой атмосферы
+Lyra - это проект по игре Space Station 14, основанный на базе ADT.
 
 ## Ссылки
 [Наш Discord](https://discord.gg/neDVhvQJBs) | Наша вики(временно отсутствует) | [Steam](https://store.steampowered.com/app/1255460/Space_Station_14/) | [Клиент без Steam](https://spacestation14.com/about/download/) | [Основной репозиторий](https://github.com/Garsh1k/Sirena-ADT)
@@ -23,7 +23,7 @@ Sirena - это проект по игре Space Station 14, вновь ожив
 ## Сборка
 1. Клонируйте этот репозиторий локально.
 2. Запустите RUN_THIS.py для инициализации подмодулей и загрузки движка.
-3. Скомпилируйте проект с помощью команды dotnet build. 
+3. Скомпилируйте проект с помощью команды dotnet build.
 
 [Более подробная инструкция по запуску проекта.](https://docs.spacestation14.com/en/general-development/setup.html)
 
